@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Donk PVP: Privacy Policy and Support</title>
+<meta name="description" content="Donk PVP is a 1v1 fighting game for iPhone and Android. Read the privacy policy, delete your player data, or get help.">
+<link rel="icon" type="image/png" href="/donkpvp/icon.png">
+<style>
+  @font-face {
+    font-family: 'Donk';
+    src: url('/donkpvp/donk.woff2') format('woff2');
+    font-display: swap;
+  }
+
+  :root {
+    --ink: #11161c;
+    --page: #1a222b;
+    --slab: #2c3843;
+    --sky: #58aede;
+    --text: #edf2f6;
+    --soft: #b9c5cf;
+    --body: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    margin: 0;
+    background: var(--page);
+    color: var(--text);
+    font: 17px/1.65 var(--body);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .hero {
+    position: relative;
+    background: linear-gradient(rgba(17, 22, 28, .25), rgba(17, 22, 28, .55) 60%, var(--page)), url('/donkpvp/coliseum.jpg') center 40% / cover;
+    padding: clamp(48px, 9vw, 104px) 20px 0;
+    text-align: center;
+    overflow: hidden;
+  }
+
+  .hero h1 { margin: 0; }
+  .hero .logo { width: min(620px, 88vw); height: auto; display: block; margin: 0 auto; }
+
+  .hero p {
+    max-width: 30em;
+    margin: 20px auto 0;
+    font-size: clamp(17px, 2.2vw, 20px);
+    line-height: 1.5;
+    color: var(--text);
+    text-shadow: 0 1px 8px rgba(0, 0, 0, .7);
+  }
+
+  .fighters {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    margin-top: 28px;
+  }
+
+  .fighters img {
+    width: min(250px, 31vw);
+    height: auto;
+    display: block;
+    -webkit-mask-image: linear-gradient(transparent, #000 12%);
+    mask-image: linear-gradient(transparent, #000 12%);
+  }
+
+  .jump {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    padding: 28px 20px 0;
+  }
+
+  .jump a {
+    font-family: 'Donk', var(--body);
+    font-size: 17px;
+    line-height: 1.2;
+    color: #fff;
+    text-decoration: none;
+    background: var(--slab);
+    border: 3px solid var(--ink);
+    border-radius: 9px;
+    padding: 14px 22px;
+  }
+
+  .jump a:hover { background: #3a4956; }
+  a:focus-visible { outline: 3px solid var(--sky); outline-offset: 3px; }
+
+  main { max-width: 740px; margin: 0 auto; padding: 24px 22px 72px; }
+  section { padding-top: 44px; scroll-margin-top: 8px; }
+
+  h2 {
+    font: 400 clamp(26px, 5vw, 34px)/1.15 'Donk', var(--body);
+    margin: 0 0 8px;
+  }
+
+  h3 { font-size: 19px; line-height: 1.35; margin: 32px 0 6px; }
+  p { margin: 0 0 14px; }
+  p, li { color: var(--soft); }
+  strong { color: var(--text); font-weight: 650; }
+  ul, ol { margin: 0 0 14px; padding-left: 1.3em; }
+  li { margin-bottom: 8px; }
+  main a { color: var(--sky); text-underline-offset: 3px; overflow-wrap: anywhere; }
+  .date { font-size: 15px; }
+
+  .slab {
+    background: var(--slab);
+    border: 3px solid var(--ink);
+    border-radius: 12px;
+    padding: 22px 24px 10px;
+    margin-top: 20px;
+  }
+
+  .slab h3 { margin-top: 0; }
+
+  footer {
+    border-top: 3px solid var(--ink);
+    padding: 26px 20px 36px;
+    text-align: center;
+    font-size: 15px;
+    color: var(--soft);
+  }
+
+  footer a { color: inherit; }
+
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <h1><img class="logo" src="/donkpvp/logo.webp" width="1000" height="176" alt="Donk PVP"></h1>
+  <p>A 1v1 fighting game with one attack, one roll and a lot of mind games. Coming to iPhone and Android.</p>
+  <div class="fighters">
+    <img src="/donkpvp/templar.webp" width="400" height="477" alt="The Templar, holding a greatsword">
+    <img src="/donkpvp/samurai.webp" width="400" height="477" alt="The Samurai, holding a katana">
+    <img src="/donkpvp/musician.webp" width="400" height="477" alt="The Musician, holding a cello">
+  </div>
+</header>
+
+<nav class="jump" aria-label="On this page">
+  <a href="#privacy">Privacy Policy</a>
+  <a href="#delete">Delete My Data</a>
+  <a href="#support">Support</a>
+</nav>
+
+<main>
+  <section id="privacy">
+    <h2>Privacy Policy</h2>
+    <p class="date">Last updated December 27, 2026</p>
+    <p>This policy covers the mobile game <strong>Donk PVP</strong>, made by <strong>Riverfront</strong> ("we"). It explains what the game collects, why, and how to have it deleted.</p>
+    <p>The short version: there is no login, no ads, no tracking and no analytics companies. We never ask for your real name, email, phone number, contacts or location, and we don't sell your data.</p>
+
+    <h3>What we collect</h3>
+    <ul>
+      <li><strong>A player ID.</strong> The first time the game connects to the internet, our server gives it a random ID so it can recognize you. It isn't tied to your phone number, email or device ID.</li>
+      <li><strong>Your player name.</strong> You start with a made-up one, like Donk1234, and can choose your own. Other players can see it on the leaderboards and in matches, so please don't use your real name.</li>
+      <li><strong>Your results.</strong> Your rating, how many ranked matches you've played and won, and your best survival scores. Your name and best results can appear on public leaderboards.</li>
+      <li><strong>Round recordings.</strong> The game may record rounds, online or offline: the moves made, where the fighters were, which fighters were used, who won, the date and time, connection speed and your phone model. It doesn't record sound, video or anything outside the game, and it doesn't include your player ID or name.</li>
+      <li><strong>Your IP address.</strong> Your phone has to send this to reach our server, as with any online service. We use it to connect matches and block abuse, and we don't save it with your player data.</li>
+    </ul>
+
+    <h3>Why we use it</h3>
+    <ul>
+      <li>To match you with opponents, run online matches and keep the leaderboards.</li>
+      <li>To stop cheating and abuse.</li>
+      <li>To train the game's bots, fix problems and balance the game, using the round recordings.</li>
+    </ul>
+
+    <h3>Who else sees it</h3>
+    <ul>
+      <li><strong>Other players</strong> see your player name, rating and results. In online matches the two phones may connect directly to keep things fast, which means the other player's phone receives your IP address.</li>
+      <li><strong>Our hosting company,</strong> DigitalOcean, runs the server the data is stored on.</li>
+      <li><strong>Apple or Google</strong> handle all purchases. We never see your card or payment details. The game is only told which skins you own.</li>
+      <li>We may share data if the law requires it.</li>
+    </ul>
+    <p>We don't sell your data or share it with advertisers.</p>
+
+    <h3>How it's protected</h3>
+    <p>Player data is kept on a server only we can manage, and each player ID has a secret key so others can't change your results. Game traffic isn't encrypted right now, which is another reason to pick a player name that isn't your real name. No online service is completely secure.</p>
+
+    <h3>How long we keep it</h3>
+    <ul>
+      <li>Your player ID, name and results stay until you delete them.</li>
+      <li>Backup copies are replaced daily and gone after about a week.</li>
+      <li>Round recordings are kept as long as they help improve the game. They have no player ID or name, so we can't tell whose they are.</li>
+    </ul>
+
+    <h3>Children</h3>
+    <p>Donk PVP is meant for players 13 and older. We don't knowingly collect data from children under 13. If you think a child has given us data, email us and we'll delete it.</p>
+
+    <h3>Your choices</h3>
+    <p>You can delete your data in the game or by email, as explained below. You can also ask us what we have about you or ask us to correct it. You never have to choose a name: if you don't, you keep the made-up one.</p>
+
+    <h3>Changes</h3>
+    <p>If this policy changes, we'll update this page and the date at the top.</p>
+  </section>
+
+  <section id="delete">
+    <h2>Delete My Data</h2>
+    <p>You can delete your Donk PVP player data at any time, and you don't need to have the game installed.</p>
+
+    <div class="slab">
+      <h3>In the game</h3>
+      <ol>
+        <li>On the main menu, tap your name on the leaderboard.</li>
+        <li>Tap <strong>Delete My Name and Scores</strong>, then tap it again to confirm.</li>
+      </ol>
+    </div>
+
+    <div class="slab">
+      <h3>By email</h3>
+      <p>Email <a href="mailto:developer@riverfrontsystems.com?subject=Delete%20my%20Donk%20PVP%20data">developer@riverfrontsystems.com</a> with the subject "Delete my Donk PVP data" and your player name. We may ask a question to make sure the name is yours. We'll delete it within 30 days.</p>
+    </div>
+
+    <h3>What gets deleted</h3>
+    <p>Your player ID, player name, rating, match record and survival scores. Backup copies are gone about a week later. If you open the game again after that, it starts over with a new, empty player ID.</p>
+
+    <h3>What stays</h3>
+    <p>Round recordings, because they have no name or ID and we can't tell whose they are. Skins you bought also stay with your Apple or Google account, so you can restore them later.</p>
+  </section>
+
+  <section id="support">
+    <h2>Support</h2>
+    <p>Found a bug, lost a skin or have a question? Email <a href="mailto:developer@riverfrontsystems.com?subject=Donk%20PVP">developer@riverfrontsystems.com</a>. If something broke, tell us your phone model and what happened.</p>
+    <p>If a skin you bought is missing, open <strong>Skins</strong> in the game and tap <strong>Restore Purchases</strong>. Refunds are handled by Apple or Google, wherever you bought it.</p>
+  </section>
+</main>
+
+<footer>
+  Donk PVP is made by <a href="/">Riverfront</a>. © 2026
+</footer>
+
+</body>
+</html>
